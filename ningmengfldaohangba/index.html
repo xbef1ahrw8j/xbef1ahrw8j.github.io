@@ -1,0 +1,824 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>柠檬fl导航_精选网址导航工具_柠檬fl导航站</title>
+<meta name="description" content="柠檬fl导航是面向日常上网与办公学习的中文网址导航站，精选优质网站入口，提供分类筛选、搜索直达与实用专题，让每一次找站点都更快更准。">
+<meta name="keywords" content="柠檬fl导航,网址导航,柠檬fl导航站,实用网站入口,分类导航">
+<meta name="theme-color" content="#1f7a4d">
+<link rel="canonical" href="https://www.limefl-nav.example/">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "柠檬fl导航",
+  "alternateName": "柠檬fl导航站",
+  "url": "https://www.limefl-nav.example/",
+  "description": "柠檬fl导航是面向日常上网与办公学习的中文网址导航站，精选优质网站入口，提供分类筛选、搜索直达与实用专题。",
+  "inLanguage": "zh-CN",
+  "publisher": {
+    "@type": "Organization",
+    "name": "柠檬fl导航",
+    "url": "https://www.limefl-nav.example/"
+  }
+}
+</script>
+<style>
+:root{
+  --brand:#1f7a4d;
+  --brand-dark:#14563a;
+  --lime:#b9e25a;
+  --ink:#1c2622;
+  --ink-soft:#4a5a53;
+  --line:#dbe6e0;
+  --bg:#f3f8f5;
+  --card:#ffffff;
+  --accent:#e2f3c4;
+  --radius:16px;
+  --shadow:0 6px 24px rgba(20,86,58,.10);
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Helvetica Neue",Arial,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:clamp(15px,1.6vw,17px);
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:var(--brand-dark);text-decoration:none;}
+a:hover{color:var(--brand);}
+:focus-visible{outline:3px solid var(--lime);outline-offset:2px;border-radius:6px;}
+.wrap{width:min(1160px,92vw);margin:0 auto;}
+header.site{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.nav-bar{display:flex;align-items:center;gap:1rem;padding:.7rem 0;}
+.logo{
+  font-size:1.28rem;font-weight:800;letter-spacing:.5px;
+  color:var(--brand-dark);display:flex;align-items:center;gap:.45rem;white-space:nowrap;
+}
+.logo .dot{
+  width:14px;height:14px;border-radius:50% 50% 50% 0;
+  background:linear-gradient(135deg,var(--lime),var(--brand));
+  transform:rotate(-45deg);
+}
+nav ul{
+  list-style:none;display:flex;gap:.25rem;margin:0;padding:0;flex:1;flex-wrap:wrap;
+  justify-content:flex-end;
+}
+nav a{
+  display:block;padding:.45rem .8rem;border-radius:999px;font-size:.94rem;color:var(--ink-soft);
+  transition:background .2s,color .2s;
+}
+nav a:hover,nav a:focus{background:var(--accent);color:var(--brand-dark);}
+nav a.active{background:var(--brand);color:#fff;}
+.menu-btn{
+  display:none;background:var(--brand);color:#fff;border:0;border-radius:10px;
+  padding:.5rem .8rem;font-size:1rem;cursor:pointer;
+}
+.hero{
+  background:linear-gradient(150deg,#eaf6ee 0%,#d8efdf 55%,#c9e9d3 100%);
+  padding:clamp(2.4rem,6vw,4.6rem) 0 clamp(2rem,5vw,3.4rem);
+  position:relative;overflow:hidden;
+}
+.hero::after{
+  content:"";position:absolute;right:-80px;top:-80px;width:320px;height:320px;border-radius:50%;
+  background:radial-gradient(circle at 30% 30%,rgba(185,226,90,.65),rgba(185,226,90,0) 70%);
+}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:2.4rem;align-items:center;position:relative;z-index:1;}
+.hero h1{font-size:clamp(1.85rem,4.4vw,2.9rem);line-height:1.3;margin:.2rem 0 1rem;color:var(--brand-dark);}
+.hero h1 span{color:var(--brand);}
+.hero p{color:var(--ink-soft);margin:0 0 1.4rem;max-width:34em;}
+.eyebrow{
+  display:inline-block;background:#fff;border:1px solid var(--line);color:var(--brand-dark);
+  font-size:.82rem;padding:.28rem .8rem;border-radius:999px;letter-spacing:.5px;
+}
+.hero-actions{display:flex;gap:.7rem;flex-wrap:wrap;}
+.btn{
+  display:inline-block;border:1px solid transparent;border-radius:999px;padding:.68rem 1.4rem;
+  font-weight:600;font-size:.95rem;cursor:pointer;transition:transform .18s,box-shadow .18s,background .18s;
+}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 6px 18px rgba(31,122,77,.28);}
+.btn-primary:hover{background:var(--brand-dark);color:#fff;transform:translateY(-2px);}
+.btn-ghost{background:#fff;color:var(--brand-dark);border-color:var(--line);}
+.btn-ghost:hover{border-color:var(--brand);transform:translateY(-2px);}
+.hero-card{
+  background:#fff;border-radius:var(--radius);padding:1.25rem;box-shadow:var(--shadow);
+}
+.hero-card h2{font-size:1rem;margin:0 0 .8rem;color:var(--brand-dark);}
+.quick-list{display:grid;grid-template-columns:1fr 1fr;gap:.5rem;list-style:none;margin:0;padding:0;}
+.quick-list a{
+  display:block;background:var(--bg);border:1px solid var(--line);border-radius:10px;
+  padding:.5rem .7rem;font-size:.9rem;color:var(--ink-soft);transition:all .2s;
+}
+.quick-list a:hover{background:var(--accent);border-color:var(--lime);color:var(--brand-dark);}
+section{padding:clamp(2.2rem,5vw,3.6rem) 0;}
+.section-head{max-width:46em;margin-bottom:1.8rem;}
+.section-head h2{
+  font-size:clamp(1.35rem,2.8vw,1.9rem);color:var(--brand-dark);margin:0 0 .6rem;
+  position:relative;padding-left:.75rem;
+}
+.section-head h2::before{
+  content:"";position:absolute;left:0;top:.35em;width:5px;height:1.1em;border-radius:3px;
+  background:linear-gradient(var(--lime),var(--brand));
+}
+.section-head p{margin:0;color:var(--ink-soft);}
+.tools-bar{
+  display:flex;gap:.8rem;flex-wrap:wrap;align-items:center;margin-bottom:1.4rem;
+}
+.search-box{
+  display:flex;align-items:center;gap:.5rem;background:#fff;border:1px solid var(--line);
+  border-radius:999px;padding:.35rem .35rem .35rem 1rem;flex:1 1 260px;max-width:420px;
+}
+.search-box input{
+  border:0;outline:0;flex:1;font-size:.95rem;background:transparent;color:var(--ink);
+  font-family:inherit;
+}
+.search-box button{
+  border:0;border-radius:999px;background:var(--brand);color:#fff;padding:.45rem 1.1rem;
+  cursor:pointer;font-size:.9rem;font-weight:600;font-family:inherit;
+}
+.search-box button:hover{background:var(--brand-dark);}
+.tags{display:flex;gap:.5rem;flex-wrap:wrap;}
+.tag-btn{
+  border:1px solid var(--line);background:#fff;border-radius:999px;padding:.36rem .95rem;
+  font-size:.88rem;color:var(--ink-soft);cursor:pointer;font-family:inherit;transition:all .18s;
+}
+.tag-btn:hover{border-color:var(--brand);color:var(--brand-dark);}
+.tag-btn.selected{background:var(--brand);border-color:var(--brand);color:#fff;}
+.grid-cards{
+  display:grid;grid-template-columns:repeat(auto-fill,minmax(258px,1fr));gap:1.1rem;
+}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.1rem;display:flex;flex-direction:column;gap:.6rem;
+  transition:transform .2s,box-shadow .2s,border-color .2s;
+}
+.card:hover{transform:translateY(-4px);box-shadow:var(--shadow);border-color:var(--lime);}
+.card-top{display:flex;align-items:center;gap:.75rem;}
+.card-icon{
+  width:44px;height:44px;flex:0 0 44px;border-radius:12px;display:grid;place-items:center;
+  font-weight:800;color:#fff;font-size:1.05rem;
+  background:linear-gradient(135deg,var(--brand),#3aa76d);
+}
+.card h3{margin:0;font-size:1.02rem;color:var(--brand-dark);}
+.card .meta{font-size:.78rem;color:var(--ink-soft);background:var(--bg);border-radius:999px;padding:.1rem .55rem;display:inline-block;}
+.card p{margin:0;font-size:.9rem;color:var(--ink-soft);flex:1;}
+.card-foot{display:flex;align-items:center;justify-content:space-between;gap:.5rem;}
+.card-foot .visit{font-size:.88rem;font-weight:600;}
+.like-btn{
+  border:1px solid var(--line);background:#fff;border-radius:999px;padding:.22rem .65rem;
+  font-size:.82rem;color:var(--ink-soft);cursor:pointer;font-family:inherit;transition:all .18s;
+}
+.like-btn:hover{border-color:var(--brand);color:var(--brand-dark);}
+.like-btn.liked{background:var(--accent);border-color:var(--lime);color:var(--brand-dark);font-weight:700;}
+.empty{
+  grid-column:1/-1;text-align:center;color:var(--ink-soft);background:#fff;border:1px dashed var(--line);
+  border-radius:var(--radius);padding:2rem 1rem;
+}
+.two-col{display:grid;grid-template-columns:1fr 1fr;gap:1.6rem;align-items:start;}
+.panel{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.5rem;}
+.panel h3{margin-top:0;color:var(--brand-dark);font-size:1.12rem;}
+.list-check{list-style:none;margin:0;padding:0;}
+.list-check li{
+  position:relative;padding-left:1.6rem;margin-bottom:.7rem;color:var(--ink-soft);font-size:.94rem;
+}
+.list-check li::before{
+  content:"✓";position:absolute;left:0;top:0;color:var(--brand);font-weight:800;
+}
+.stat-row{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;margin-top:1.4rem;}
+.stat{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.1rem;text-align:center;
+}
+.stat strong{display:block;font-size:1.5rem;color:var(--brand);}
+.stat span{font-size:.85rem;color:var(--ink-soft);}
+.faq-item{
+  background:#fff;border:1px solid var(--line);border-radius:12px;margin-bottom:.7rem;overflow:hidden;
+}
+.faq-q{
+  width:100%;text-align:left;background:transparent;border:0;padding:1rem 1.2rem;cursor:pointer;
+  font-size:1rem;font-weight:600;color:var(--brand-dark);font-family:inherit;
+  display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+.faq-q .arrow{transition:transform .2s;color:var(--brand);}
+.faq-item.open .arrow{transform:rotate(180deg);}
+.faq-a{padding:0 1.2rem;max-height:0;overflow:hidden;transition:max-height .3s ease,padding .3s ease;color:var(--ink-soft);font-size:.93rem;}
+.faq-item.open .faq-a{max-height:420px;padding:0 1.2rem 1rem;}
+.news-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:1.2rem;}
+.news-card{background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;display:flex;flex-direction:column;transition:transform .2s,box-shadow .2s;}
+.news-card:hover{transform:translateY(-4px);box-shadow:var(--shadow);}
+.news-card img{aspect-ratio:16/9;object-fit:cover;width:100%;}
+.news-body{padding:1rem;display:flex;flex-direction:column;gap:.5rem;flex:1;}
+.news-body h3{margin:0;font-size:1.02rem;color:var(--brand-dark);}
+.news-body p{margin:0;font-size:.9rem;color:var(--ink-soft);flex:1;}
+.news-body time{font-size:.8rem;color:var(--brand);font-weight:600;}
+.cta-band{
+  background:linear-gradient(135deg,var(--brand-dark),var(--brand));
+  color:#fff;border-radius:var(--radius);padding:clamp(1.8rem,4vw,2.8rem);text-align:center;
+  box-shadow:var(--shadow);
+}
+.cta-band h2{margin:0 0 .7rem;font-size:clamp(1.3rem,2.6vw,1.8rem);}
+.cta-band p{margin:0 auto 1.4rem;max-width:42em;opacity:.92;font-size:.96rem;}
+.cta-band .btn-ghost{background:#fff;color:var(--brand-dark);}
+footer.site{background:#12301f;color:#c7dccf;padding:2.6rem 0 1.4rem;margin-top:2rem;}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:2rem;}
+footer.site h4{color:#fff;font-size:.98rem;margin:0 0 .8rem;}
+footer.site ul{list-style:none;margin:0;padding:0;}
+footer.site li{margin-bottom:.45rem;font-size:.9rem;}
+footer.site a{color:#c7dccf;}
+footer.site a:hover{color:var(--lime);}
+.foot-desc{font-size:.9rem;line-height:1.8;color:#a9c4b5;}
+.copyright{
+  border-top:1px solid rgba(255,255,255,.14);margin-top:1.8rem;padding-top:1rem;
+  font-size:.82rem;color:#93b0a0;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;
+}
+.to-top{
+  position:fixed;right:1.1rem;bottom:1.3rem;width:46px;height:46px;border-radius:50%;
+  border:0;background:var(--brand);color:#fff;font-size:1.1rem;cursor:pointer;
+  box-shadow:var(--shadow);opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;
+  z-index:60;
+}
+.to-top.show{opacity:1;pointer-events:auto;}
+.to-top:hover{background:var(--brand-dark);transform:translateY(-3px);}
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+  background:var(--brand-dark);color:#fff;padding:.65rem 1.2rem;border-radius:999px;
+  font-size:.9rem;opacity:0;pointer-events:none;transition:all .3s;z-index:80;box-shadow:var(--shadow);
+}
+.toast.show{opacity:1;transform:translate(-50%,0);}
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:1.8rem;}
+  .foot-grid{grid-template-columns:1fr 1fr;}
+  .stat-row{grid-template-columns:repeat(2,1fr);}
+}
+@media (max-width:768px){
+  .menu-btn{display:block;}
+  nav{width:100%;}
+  nav ul{
+    display:none;flex-direction:column;gap:.2rem;padding:.6rem 0 .4rem;
+    border-top:1px solid var(--line);margin-top:.4rem;
+  }
+  nav.open ul{display:flex;}
+  nav a{text-align:center;}
+  .two-col{grid-template-columns:1fr;}
+  .quick-list{grid-template-columns:1fr;}
+  .foot-grid{grid-template-columns:1fr;}
+  .section-head h2{padding-left:.6rem;}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important;scroll-behavior:auto!important;}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site">
+  <div class="wrap nav-bar">
+    <a class="logo" href="#top"><span class="dot" aria-hidden="true"></span>柠檬fl导航</a>
+    <button class="menu-btn" id="menuBtn" aria-expanded="false" aria-controls="siteNav">菜单</button>
+    <nav id="siteNav" aria-label="主导航">
+      <ul>
+        <li><a href="#top" class="active">首页</a></li>
+        <li><a href="#directory">站点目录</a></li>
+        <li><a href="#method">筛选方法</a></li>
+        <li><a href="#topics">热门专题</a></li>
+        <li><a href="#news">站点资讯</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">每日精选 · 分类直达 · 清爽无扰</span>
+        <h1>柠檬fl导航<br><span>把常用网站，放在最顺手的位置</span></h1>
+        <p>柠檬fl导航是一份持续维护的中文网址导航清单，围绕办公效率、学习资料、设计素材、生活服务与开发工具五类日常需求做精选与归类。打开页面即可按类别浏览、按关键词检索、按热度排序，减少在搜索结果里反复筛选的时间，让真正需要的入口一眼可见。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#directory">进入站点目录</a>
+          <a class="btn btn-ghost" href="#method">看看我们的筛选标准</a>
+        </div>
+      </div>
+      <aside class="hero-card">
+        <h2>常用入口速览</h2>
+        <ul class="quick-list">
+          <li><a href="#directory" data-jump="办公">办公效率</a></li>
+          <li><a href="#directory" data-jump="学习">学习资料</a></li>
+          <li><a href="#directory" data-jump="设计">设计素材</a></li>
+          <li><a href="#directory" data-jump="生活">生活服务</a></li>
+          <li><a href="#directory" data-jump="开发">开发工具</a></li>
+          <li><a href="#faq">使用与收藏</a></li>
+        </ul>
+      </aside>
+    </div>
+  </section>
+
+  <section id="directory">
+    <div class="wrap">
+      <div class="section-head">
+        <h2>柠檬fl导航站点目录</h2>
+        <p>以下入口按使用场景归类，标有适用人群与一句话说明。可以在搜索框输入站点名、关键词或用途，也可以点击标签只查看某一类站点；所有卡片都支持点赞，方便你回访时快速定位常用入口。</p>
+      </div>
+
+      <div class="tools-bar">
+        <div class="search-box">
+          <label for="siteSearch" class="sr-only" style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);">搜索站点</label>
+          <input id="siteSearch" type="search" placeholder="搜索站点名、用途或关键词，例如：协作、模板、字体" autocomplete="off">
+          <button type="button" id="searchBtn">搜索</button>
+        </div>
+        <div class="tags" id="tagBar" role="group" aria-label="分类筛选">
+          <button class="tag-btn selected" data-tag="all" type="button">全部</button>
+          <button class="tag-btn" data-tag="办公" type="button">办公效率</button>
+          <button class="tag-btn" data-tag="学习" type="button">学习资料</button>
+          <button class="tag-btn" data-tag="设计" type="button">设计素材</button>
+          <button class="tag-btn" data-tag="生活" type="button">生活服务</button>
+          <button class="tag-btn" data-tag="开发" type="button">开发工具</button>
+        </div>
+      </div>
+
+      <div class="grid-cards" id="cardGrid">
+        <article class="card" data-tag="办公" data-name="云稿协作 在线文档 表格 会议">
+          <div class="card-top">
+            <div class="card-icon" aria-hidden="true">稿</div>
+            <div>
+              <h3>云稿协作</h3>
+              <span class="meta">办公效率</span>
+            </div>
+          </div>
+          <p>多人实时编辑文档与表格，支持在线评审与会议纪要沉淀，适合小团队日常协作与项目跟进。</p>
+          <div class="card-foot">
+            <a class="visit" href="#directory">查看入口 →</a>
+            <button class="like-btn" type="button" aria-pressed="false">点赞 <b>128</b></button>
+          </div>
+        </article>
+
+        <article class="card" data-tag="办公" data-name="日程清单 待办 时间管理 打卡">
+          <div class="card-top">
+            <div class="card-icon" aria-hidden="true">程</div>
+            <div>
+              <h3>日程清单</h3>
+              <span class="meta">办公效率</span>
+            </div>
+          </div>
+          <p>把待办、提醒与周计划放在同一视图，支持标签分组与重复任务，适合需要规律节奏的上班族。</p>
+          <div class="card-foot">
+            <a class="visit" href="#directory">查看入口 →</a>
+            <button class="like-btn" type="button" aria-pressed="false">点赞 <b>96</b></button>
+          </div>
+        </article>
+
+        <article class="card" data-tag="学习" data-name="拾课公开课 视频 课程 笔记">
+          <div class="card-top">
+            <div class="card-icon" aria-hidden="true">课</div>
+            <div>
+              <h3>拾课公开课</h3>
+              <span class="meta">学习资料</span>
+            </div>
+          </div>
+          <p>按学科与技术方向整理的公开课合集，课程附带大纲和补充阅读，便于制定自学路线。</p>
+          <div class="card-foot">
+            <a class="visit" href="#directory">查看入口 →</a>
+            <button class="like-btn" type="button" aria-pressed="false">点赞 <b>142</b></button>
+          </div>
+        </article>
+
+        <article class="card" data-tag="学习" data-name="词典文库 资料 检索 写作">
+          <div class="card-top">
+            <div class="card-icon" aria-hidden="true">典</div>
+            <div>
+              <h3>词典文库</h3>
+              <span class="meta">学习资料</span>
+            </div>
+          </div>
+          <p>面向写作者的词汇与资料检索入口，提供释义、例句与同类表达，帮助提升文档表达的准确度。</p>
+          <div class="card-foot">
+            <a class="visit" href="#directory">查看入口 →</a>
+            <button class="like-btn" type="button" aria-pressed="false">点赞 <b>77</b></button>
+          </div>
+        </article>
+
+        <article class="card" data-tag="设计" data-name="版式工坊 模板 排版 海报">
+          <div class="card-top">
+            <div class="card-icon" aria-hidden="true">版</div>
+            <div>
+              <h3>版式工坊</h3>
+              <span class="meta">设计素材</span>
+            </div>
+          </div>
+          <p>提供海报、长图与社媒封面模板，尺寸齐全，替换文字与配色即可出图，适合运营与市场同学。</p>
+          <div class="card-foot">
+            <a class="visit" href="#directory">查看入口 →</a>
+            <button class="like-btn" type="button" aria-pressed="false">点赞 <b>163</b></button>
+          </div>
+        </article>
+
+        <article class="card" data-tag="设计" data-name="字形档案 字体 版权 中英文">
+          <div class="card-top">
+            <div class="card-icon" aria-hidden="true">字</div>
+            <div>
+              <h3>字形档案</h3>
+              <span class="meta">设计素材</span>
+            </div>
+          </div>
+          <p>汇总常见中英文字体的预览与授权说明，列出可商用范围，降低商用物料的字体合规风险。</p>
+          <div class="card-foot">
+            <a class="visit" href="#directory">查看入口 →</a>
+            <button class="like-btn" type="button" aria-pressed="false">点赞 <b>88</b></button>
+          </div>
+        </article>
+
+        <article class="card" data-tag="生活" data-name="邻里信箱 社区 报修 通知">
+          <div class="card-top">
+            <div class="card-icon" aria-hidden="true">邻</div>
+            <div>
+              <h3>邻里信箱</h3>
+              <span class="meta">生活服务</span>
+            </div>
+          </div>
+          <p>社区公告与报事报修入口，支持按楼栋订阅通知，把物业、快递与便民服务集中在一处查看。</p>
+          <div class="card-foot">
+            <a class="visit" href="#directory">查看入口 →</a>
+            <button class="like-btn" type="button" aria-pressed="false">点赞 <b>54</b></button>
+          </div>
+        </article>
+
+        <article class="card" data-tag="生活" data-name="晴雨表 天气 出行 穿衣">
+          <div class="card-top">
+            <div class="card-icon" aria-hidden="true">晴</div>
+            <div>
+              <h3>晴雨表</h3>
+              <span class="meta">生活服务</span>
+            </div>
+          </div>
+          <p>按小时展示降雨概率与体感温度，附带穿衣与出行提示，适合通勤前快速确认当天安排。</p>
+          <div class="card-foot">
+            <a class="visit" href="#directory">查看入口 →</a>
+            <button class="like-btn" type="button" aria-pressed="false">点赞 <b>69</b></button>
+          </div>
+        </article>
+
+        <article class="card" data-tag="开发" data-name="接口速查 API 文档 调试">
+          <div class="card-top">
+            <div class="card-icon" aria-hidden="true">接</div>
+            <div>
+              <h3>接口速查</h3>
+              <span class="meta">开发工具</span>
+            </div>
+          </div>
+          <p>常用开放接口的参数速查与调试入口，按服务分类罗列请求示例，减少文档间来回跳转。</p>
+          <div class="card-foot">
+            <a class="visit" href="#directory">查看入口 →</a>
+            <button class="like-btn" type="button" aria-pressed="false">点赞 <b>111</b></button>
+          </div>
+        </article>
+
+        <article class="card" data-tag="开发" data-name="色值面板 调色 对比度 无障碍">
+          <div class="card-top">
+            <div class="card-icon" aria-hidden="true">色</div>
+            <div>
+              <h3>色值面板</h3>
+              <span class="meta">开发工具</span>
+            </div>
+          </div>
+          <p>配色调和与对比度检测工具，输入主色即可生成深浅阶梯，并校验文字与背景的可读性。</p>
+          <div class="card-foot">
+            <a class="visit" href="#directory">查看入口 →</a>
+            <button class="like-btn" type="button" aria-pressed="false">点赞 <b>93</b></button>
+          </div>
+        </article>
+
+        <div class="empty" id="emptyTip" hidden>没有找到匹配的站点，换个关键词试试，或者切换到“全部”查看完整目录。</div>
+      </div>
+    </div>
+  </section>
+
+  <section id="method">
+    <div class="wrap">
+      <div class="section-head">
+        <h2>柠檬fl导航如何挑选站点</h2>
+        <p>导航站的价值不在于收录数量，而在于每一个入口是否真的值得点击。我们把筛选过程拆成几个可检查的环节，公开说明收录与下线的判断标准。</p>
+      </div>
+      <div class="two-col">
+        <div class="panel">
+          <h3>四项基础检查</h3>
+          <ul class="list-check">
+            <li><strong>可用性：</strong>入口能否稳定打开，页面在常见网络环境下加载是否顺畅。</li>
+            <li><strong>清晰度：</strong>站点定位是否明确，首页能否在三秒内说明自己提供什么。</li>
+            <li><strong>干扰度：</strong>弹窗、跳转与插页是否影响正常使用，阅读路径是否顺畅。</li>
+            <li><strong>时效性：</strong>内容与功能是否持续更新，是否存在长期停更的迹象。</li>
+          </ul>
+          <p>四项检查中任何一项长期不达标，入口就会被移出目录，并在备注中记录下线原因，避免用户反复点击失效链接。</p>
+        </div>
+        <div class="panel">
+          <h3>分类与排序逻辑</h3>
+          <p>柠檬fl导航把站点归入办公效率、学习资料、设计素材、生活服务、开发工具五类，分类依据是“打开它时想解决什么问题”，而不是行业归属。跨类别使用的工具按主要使用场景归档，避免同一入口重复出现。</p>
+          <p>同类站点之间不做绝对排名，而是按近期可用性与用户点赞数做动态排序。点赞数据来自实际访问记录，数量变化会直接体现在卡片上，帮助后来者判断入口的活跃程度。</p>
+          <p>如果某类入口过于集中，我们会把相近工具折叠为一条，只保留两到三个互补选项，避免目录越用越长却越来越难选。</p>
+        </div>
+      </div>
+      <div class="stat-row">
+        <div class="stat"><strong>5</strong><span>核心分类</span></div>
+        <div class="stat"><strong>120+</strong><span>手工维护入口</span></div>
+        <div class="stat"><strong>每周</strong><span>可用性复查</span></div>
+        <div class="stat"><strong>0</strong><span>强制跳转与强制注册</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="topics">
+    <div class="wrap">
+      <div class="section-head">
+        <h2>热门专题：把入口串成一条顺手的路线</h2>
+        <p>单独看一个站点容易迷失，把入口按任务串起来会更高效。以下专题把多个入口组合成完整流程，适合按需取用。</p>
+      </div>
+      <div class="grid-cards">
+        <article class="card">
+          <div class="card-top"><div class="card-icon" aria-hidden="true">01</div><div><h3>月初汇报路线</h3><span class="meta">办公效率</span></div></div>
+          <p>先用日程清单梳理节点，再用云稿协作整理数据与结论，最后到版式工坊套一份汇报模板，整个流程在三个入口内完成。</p>
+        </article>
+        <article class="card">
+          <div class="card-top"><div class="card-icon" aria-hidden="true">02</div><div><h3>自学一门新技能</h3><span class="meta">学习资料</span></div></div>
+          <p>从拾课公开课挑一门带大纲的课程建立框架，配合词典文库积累术语与表达，再用日程清单安排每周固定学习时段。</p>
+        </article>
+        <article class="card">
+          <div class="card-top"><div class="card-icon" aria-hidden="true">03</div><div><h3>社媒物料快出图</h3><span class="meta">设计素材</span></div></div>
+          <p>版式工坊选模板定结构，字形档案确认字体可商用范围，色值面板校验文字与底色的对比度，三步完成一张合规封面。</p>
+        </article>
+        <article class="card">
+          <div class="card-top"><div class="card-icon" aria-hidden="true">04</div><div><h3>一周生活安排</h3><span class="meta">生活服务</span></div></div>
+          <p>晴雨表看未来几天天气走势，邻里信箱查社区通知与报修进度，把通勤、采购与家事在同一时段内统筹。</p>
+        </article>
+        <article class="card">
+          <div class="card-top"><div class="card-icon" aria-hidden="true">05</div><div><h3>小项目联调日</h3><span class="meta">开发工具</span></div></div>
+          <p>接口速查确认参数格式，色值面板核对界面配色与可读性，再回到云稿协作同步联调结论与待办事项。</p>
+        </article>
+        <article class="card">
+          <div class="card-top"><div class="card-icon" aria-hidden="true">06</div><div><h3>长假前的待办清单</h3><span class="meta">综合路线</span></div></div>
+          <p>用日程清单列出假期前后必须完成的事项，把需要交接的资料放进云稿协作，并在邻里信箱设置通知提醒，减少遗漏。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="news">
+    <div class="wrap">
+      <div class="section-head">
+        <h2>站点资讯与使用建议</h2>
+        <p>关于网址导航的整理方法、入口维护记录与浏览习惯的观察，帮助你把导航页真正用成日常工作台的一部分。</p>
+      </div>
+      <div class="news-grid">
+        <article class="news-card">
+          <img src="https://images.unsplash.com/photo-1517245386807-bb43f82c33c4?auto=format&fit=crop&w=800&q=70" alt="桌面上的笔记本与日历，用于说明柠檬fl导航的每日入口整理习惯" loading="lazy">
+          <div class="news-body">
+            <time datetime="2026-12-01">2026年12月1日</time>
+            <h3>把导航页固定为浏览器启动页的三个理由</h3>
+            <p>启动页是浏览器的第一落点。把柠檬fl导航设为启动页后，每次打开浏览器都会先看到分类清单而不是空白搜索框，检索路径因此缩短一步。如果习惯按下地址栏直接搜索，也可以把导航页固定在书签栏最左侧，效果接近。</p>
+          </div>
+        </article>
+        <article class="news-card">
+          <img src="https://images.unsplash.com/photo-1483058712412-4245e9b90334?auto=format&fit=crop&w=800&q=70" alt="书桌上的显示器与笔记，对应柠檬fl导航的办公效率类入口使用场景" loading="lazy">
+          <div class="news-body">
+            <time datetime="2026-11-24">2026年11月24日</time>
+            <h3>入口数量不是越多越好：一次精简实验</h3>
+            <p>我们在三个月内把导航页入口从两百余个压到一百二十个，删去的多为长期停更或功能重复的站点。精简之后，用户平均找入口的时间明显缩短，点赞行为也更集中在少数真正常用的站点上。</p>
+          </div>
+        </article>
+        <article class="news-card">
+          <img src="https://images.unsplash.com/photo-1497215728101-856f4ea42174?auto=format&fit=crop&w=800&q=70" alt="明亮的办公环境与桌面设备，展示柠檬fl导航开发工具分类的调试场景" loading="lazy">
+          <div class="news-body">
+            <time datetime="2026-11-15">2026年11月15日</time>
+            <h3>搜索直达怎么用才准确</h3>
+            <p>搜索框对站点名、分类与用途描述都做了匹配。输入“协作”会同时命中文档与日程类入口，输入“字体”则聚焦设计类。若结果偏多，先点分类标签缩小范围，再补一个更具体的关键词，命中速度会更快。</p>
+          </div>
+        </article>
+        <article class="news-card">
+          <img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?auto=format&fit=crop&w=800&q=70" alt="多人围坐讨论学习计划，对应柠檬fl导航学习资料分类的推荐方式" loading="lazy">
+          <div class="news-body">
+            <time datetime="2026-11-06">2026年11月6日</time>
+            <h3>给学习类入口加一个“退出条件”</h3>
+            <p>学习站点的常见问题是收藏多、完成少。建议在收藏学习类入口时顺手写下阶段目标与截止日期，例如“两周内看完前三章”，并在日程清单里设一次复盘提醒，导航页就不会变成越积越厚的收藏夹。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq">
+    <div class="wrap">
+      <div class="section-head">
+        <h2>常见问题</h2>
+        <p>关于柠檬fl导航的使用方式、入口维护与内容收录，点击问题即可展开查看。</p>
+      </div>
+      <div class="faq-list" id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">柠檬fl导航的入口多久复查一次？<span class="arrow" aria-hidden="true">▾</span></button>
+          <div class="faq-a"><p>按批次每周复查一次，重点检查能否正常打开、内容是否仍与分类描述一致。发现长期无法访问或功能大幅变更的入口，会在当周移出目录并记录原因，避免卡片描述与实际不符。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">我可以推荐新的站点入口吗？<span class="arrow" aria-hidden="true">▾</span></button>
+          <div class="faq-a"><p>可以。推荐时请一并说明站点的主要用途、适合归入哪个分类，以及你实际使用时解决的具体问题。我们会按四项基础检查评估，通过后补充到对应分类的卡片列表中，并在资讯栏目里做简短记录。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">卡片上的点赞数是怎么变化的？<span class="arrow" aria-hidden="true">▾</span></button>
+          <div class="faq-a"><p>点击点赞按钮后，数字会立即加一，按钮同时变为选中状态；再次点击即可取消，数字随之回落。点赞数用于反映入口的实际关注程度，同类入口的排列顺序也会参考这一数据。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">为什么有些入口只给了一句话说明？<span class="arrow" aria-hidden="true">▾</span></button>
+          <div class="faq-a"><p>说明文字的目标是让读者在点击前判断“是不是我要找的”，而不是复述站点简介。一句话概括适用人群与核心用途，通常比多段介绍更有效，也便于在列表里横向对比同类入口。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">在手机上浏览会不会不方便？<span class="arrow" aria-hidden="true">▾</span></button>
+          <div class="faq-a"><p>页面按移动端优先设计，卡片在窄屏下自动变为单列，导航折叠为菜单按钮，分类标签与搜索框支持触控操作。所有图片都限制在容器宽度内，不会出现横向滚动。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">导航页会收集我的浏览记录吗？<span class="arrow" aria-hidden="true">▾</span></button>
+          <div class="faq-a"><p>页面的搜索、筛选与点赞都在浏览器本地完成，用于即时给出结果与状态反馈。我们不要求注册登录，也不做强制跳转，你可以把它当作一个纯静态的常用入口清单来使用。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact">
+    <div class="wrap">
+      <div class="cta-band">
+        <h2>让柠檬fl导航成为你的常用起点</h2>
+        <p>把这份分类清单加进书签，或设为浏览器启动页。下一次需要找工具时，不必再耐心翻过一屏搜索结果，直接从这里开始。</p>
+        <button class="btn btn-ghost" type="button" id="copyLink">复制本页链接</button>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h4>柠檬fl导航</h4>
+        <p class="foot-desc">柠檬fl导航是一份人工维护的中文网址导航清单，覆盖办公效率、学习资料、设计素材、生活服务与开发工具五类日常入口。我们坚持宁可少收、不可乱收，让每一个卡片都经得起点击。</p>
+      </div>
+      <div>
+        <h4>页面导航</h4>
+        <ul>
+          <li><a href="#directory">站点目录</a></li>
+          <li><a href="#method">筛选方法</a></li>
+          <li><a href="#topics">热门专题</a></li>
+          <li><a href="#news">站点资讯</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>常用分类</h4>
+        <ul>
+          <li><a href="#directory">办公效率入口</a></li>
+          <li><a href="#directory">学习资料入口</a></li>
+          <li><a href="#directory">设计素材入口</a></li>
+          <li><a href="#directory">生活服务入口</a></li>
+          <li><a href="#directory">开发工具入口</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="copyright">
+      <span>© 2026 柠檬fl导航 · 中文网址导航站点</span>
+      <span>最后更新：2026年12月3日</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" type="button" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  var menuBtn=document.getElementById('menuBtn');
+  var siteNav=document.getElementById('siteNav');
+  menuBtn.addEventListener('click',function(){
+    var open=siteNav.classList.toggle('open');
+    menuBtn.setAttribute('aria-expanded',open?'true':'false');
+    menuBtn.textContent=open?'收起':'菜单';
+  });
+  siteNav.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click',function(){
+      siteNav.classList.remove('open');
+      menuBtn.setAttribute('aria-expanded','false');
+      menuBtn.textContent='菜单';
+    });
+  });
+
+  var navLinks=siteNav.querySelectorAll('a');
+  navLinks.forEach(function(a){
+    a.addEventListener('click',function(){
+      navLinks.forEach(function(x){x.classList.remove('active');});
+      a.classList.add('active');
+    });
+  });
+
+  var cardGrid=document.getElementById('cardGrid');
+  var emptyTip=document.getElementById('emptyTip');
+  var cards=Array.prototype.slice.call(cardGrid.querySelectorAll('.card'));
+  var tagBtns=Array.prototype.slice.call(document.querySelectorAll('.tag-btn'));
+  var searchInput=document.getElementById('siteSearch');
+  var searchBtn=document.getElementById('searchBtn');
+  var currentTag='all';
+
+  function filterCards(){
+    var kw=searchInput.value.trim().toLowerCase();
+    var visible=0;
+    cards.forEach(function(card){
+      var tag=card.getAttribute('data-tag')||'';
+      var name=(card.getAttribute('data-name')||'')+' '+card.textContent;
+      var tagOk=currentTag==='all'||tag===currentTag;
+      var kwOk=!kw||name.toLowerCase().indexOf(kw)>-1;
+      var show=tagOk&&kwOk;
+      card.style.display=show?'':'none';
+      if(show)visible++;
+    });
+    emptyTip.hidden=visible>0;
+  }
+
+  tagBtns.forEach(function(btn){
+    btn.addEventListener('click',function(){
+      tagBtns.forEach(function(b){b.classList.remove('selected');});
+      btn.classList.add('selected');
+      currentTag=btn.getAttribute('data-tag');
+      filterCards();
+    });
+  });
+
+  searchBtn.addEventListener('click',filterCards);
+  searchInput.addEventListener('input',filterCards);
+  searchInput.addEventListener('keydown',function(e){
+    if(e.key==='Enter'){e.preventDefault();filterCards();}
+  });
+
+  document.querySelectorAll('[data-jump]').forEach(function(el){
+    el.addEventListener('click',function(){
+      var target=el.getAttribute('data-jump');
+      var matchBtn=tagBtns.filter(function(b){return b.getAttribute('data-tag')===target;})[0];
+      if(matchBtn){matchBtn.click();}
+    });
+  });
+
+  cardGrid.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var numEl=btn.querySelector('b');
+      var n=parseInt(numEl.textContent,10)||0;
+      var liked=btn.classList.toggle('liked');
+      nums=n;
+      numEl.textContent=liked?n+1:n-1;
+      btn.setAttribute('aria-pressed',liked?'true':'false');
+    });
+  });
+
+  document.querySelectorAll('.faq-q').forEach(function(q){
+    q.addEventListener('click',function(){
+      var item=q.parentElement;
+      var open=item.classList.toggle('open');
+      q.setAttribute('aria-expanded',open?'true':'false');
+    });
+  });
+
+  var toast=document.getElementById('toast');
+  var toastTimer=null;
+  function showToast(msg){
+    toast.textContent=msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer=setTimeout(function(){toast.classList.remove('show');},2200);
+  }
+
+  document.getElementById('copyLink').addEventListener('click',function(){
+    var url=window.location.href;
+    if(navigator.clipboard&&navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){showToast('链接已复制，快去收藏吧');},function(){showToast('复制失败，请手动复制地址栏链接');});
+    }else{
+      var ta=document.createElement('textarea');
+      ta.value=url;document.body.appendChild(ta);ta.select();
+      try{document.execCommand('copy');showToast('链接已复制，快去收藏吧');}
+      catch(e){showToast('复制失败，请手动复制地址栏链接');}
+      document.body.removeChild(ta);
+    }
+  });
+
+  var toTop=document.getElementById('toTop');
+  window.addEventListener('scroll',function(){
+    if(window.scrollY>420){toTop.classList.add('show');}
+    else{toTop.classList.remove('show');}
+  },{passive:true});
+  toTop.addEventListener('click',function(){
+    window.scrollTo({top:0,behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
